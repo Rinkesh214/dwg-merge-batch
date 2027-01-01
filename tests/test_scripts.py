@@ -17,11 +17,8 @@ def test_scripts_are_ascii_with_crlf():
     for p in SCRIPTS.iterdir():
         data = p.read_bytes()
         data.decode("ascii")
-        assert b"
-" in data, p.name
-        assert b"
-" not in data.replace(b"
-", b""), f"{p.name} has bare LF line endings"
+        assert b"\r\n" in data, p.name
+        assert b"\n" not in data.replace(b"\r\n", b""), f"{p.name} has bare LF line endings"
 
 
 def test_v3_uses_core_console():
