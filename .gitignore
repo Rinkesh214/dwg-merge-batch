@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+*.log
+.vscode/
+.idea/
+Thumbs.db
+merge_log.txt
+merge_console_log.txt
+MERGE_ALL.scr
+MERGED_*.dwg
